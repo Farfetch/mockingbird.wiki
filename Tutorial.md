@@ -27,26 +27,26 @@ To focus on mockingbird operations, we're going to use an already made sample ap
 
 1. Open the sample app on Xcode and run to see if it's running. You should see:
 
-[[images/tutorial_01.png]]
+> [[images/tutorial_01.png]]
 
 2. Select the first cell to see some details. You should see:
 
-[[images/tutorial_02.png]]
+> [[images/tutorial_02.png]]
 
 3. Start the 'server' and 'proxy' on mockingbird and see if data is already being captured. You should see:
 
-[[images/tutorial_03.png]]
+> [[images/tutorial_03.png]]
 
 4. To change data using the testset's sample, go to `Test` screen and select 'Star Trek'. On the device, kill the app and re-open, to make sure data will be downloaded again. Now you should see mocked data: 
 
-[[images/tutorial_04.png]]
+> [[images/tutorial_04.png]]
 
 5. Select the first cell again to see the mocked details. You should see: 
 
-[[images/tutorial_05.png]]
+> [[images/tutorial_05.png]]
 
 > Notice that everytime a data mock is accessed, will increase a counter so you have sure everything is working. Also you will see the mock being used on capture timeline with green color.
 
-[[images/tutorial_06.png]]
+> [[images/tutorial_06.png]]
 
-[[images/tutorial_07.png]]
+> [[images/tutorial_07.png]]
