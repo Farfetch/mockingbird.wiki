@@ -1,5 +1,5 @@
 
-[[images/logo.png]]
+![](https://github.com/Farfetch/mockingbird/blob/master/docs/logo_medium.png)
 
 1. <a href="#what">What is?</a>
 1. <a href="#how">How it works?</a>
